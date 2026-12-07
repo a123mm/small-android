@@ -1,0 +1,11 @@
+# 构建产物
+build/
+*.apk
+!*.apk.placeholder
+
+# 签名文件（首次运行 build.sh 会自动生成）
+*.keystore
+*.jks
+
+# 签名旁路文件
+*.idsig
